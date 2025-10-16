@@ -1,4 +1,4 @@
-# Speedroulette
+# Speed Meeting Generator
 
 Ett lättviktigt verktyg för att skapa rättvisa speed meeting-sessioner. Skapat av **Spinnrock Innovation Lab** och **Janne Kemi ([@kemikal](https://github.com/kemikal))**.
 
@@ -16,11 +16,9 @@ Speedroulette säkerställer att varje deltagare paras ihop med nya personer var
 
 ## Live-demo
 
-1. Forka eller klona repot.
-2. Aktivera **GitHub Pages** i repots inställningar (Branch: `main`, Folder: `/root`).
-3. Dela den genererade URL:en – sidan är statisk och körs direkt i webbläsaren.
+Testa verktyget direkt här: **https://kemikal.github.io/speed-meeting-generator/**
 
-Alternativt kan du lägga projektet på valfri statisk host, t.ex. Vercel, Netlify eller ditt eget webbhotell.
+Vill du anpassa eller drifta själv? Följ instruktionerna nedan för att forka och köra lokalt.
 
 ## Kom igång lokalt
 
@@ -55,7 +53,8 @@ python3 -m http.server
 
 | Del              | Beskrivning                                                                 |
 | ---------------- | --------------------------------------------------------------------------- |
-| `index.html`     | Grundlayout, inline-styles och gränssnitt för listor, knappar och historik. |
+| `index.html`     | Grundlayout för komponenter och struktur.                                   |
+| `style.css`      | All styling: dark mode, tvåkolumnslayout och responsivitet.                 |
 | `script.js`      | Affärslogik: deltagarhantering, pairing-algoritm, localStorage, UI-state.   |
 | `localStorage`   | Nycklarna `participants`, `pastPairs`, `round`, `roundHistory`, `noMoreRounds`. |
 
@@ -68,14 +67,14 @@ python3 -m http.server
 
 ## Anpassning
 
-- Vill du ändra tema? Justera inline-styles i `index.html`.
+- Vill du ändra tema? Justera `style.css` eller lägg till egna klasser i `index.html`.
 - Behov av egna regler (t.ex. fasta bord eller tidsblock)? Utöka `findNextRound` eller lägg till metadata i `roundHistory`.
 - Önskas export/import? Lägg till JSON-export av localStorage för att dela sessioner.
 
 ## Licens & attribut
 
-Projektet distribueras under MIT-licensen (lägg till valfri licensfil om du behöver). Vid återbruk – länka gärna tillbaka hit och creda **Spinnrock Innovation Lab** och **Janne Kemi / kemikal**.
+Projektet distribueras under MIT-licensen. Vid återbruk – länka gärna tillbaka hit och creda **Spinnrock Innovation Lab** och **Janne Kemi / kemikal**.
 
 ## Support & feedback
 
-Öppna ett issue eller starta en diskussion i repot – pull requests välkomnas! Tagga oss gärna när du delar din variant.
+Öppna ett issue eller starta en diskussion i repot – pull requests välkomnas! Tagga oss gärna när du använder Speed Meeting Generator!
