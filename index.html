@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <title>Speed Meeting Generator</title>
+  
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  
+</head>
+<body>
+  <h1>Speed Meeting Generator</h1>
+
+  <div class="layout">
+    <section class="column column--results">
+      <h2>Matcher</h2>
+      <button id="nextRound">Nästa runda</button>
+      <p id="roundProgress" class="meta-info">Rundor: 0/0</p>
+      <h3 id="roundTitle"></h3>
+      <ul id="output"></ul>
+    </section>
+
+    <section class="column column--form">
+      <h2>Deltagare</h2>
+      <label for="names">Skriv namn (kommaseparerade eller en per rad):</label>
+      <textarea id="names" rows="6"></textarea>
+      <button id="saveNames">Spara deltagare</button>
+
+      <div class="participants-section">
+        <button id="toggleParticipants" class="toggle-button" type="button">Visa sparade deltagare</button>
+        <div id="participantsContainer">
+          <ul id="participantsList"></ul>
+          <button id="clearParticipants" class="danger-button hidden" type="button">Ta bort alla deltagare</button>
+        </div>
+      </div>
+
+      <div class="history-section">
+        <button id="toggleHistory" class="toggle-button" type="button">Visa historik</button>
+        <div id="historyContainer" class="hidden">
+          <ul id="historyList" class="history-list"></ul>
+          <button id="resetRounds" class="danger-button hidden" type="button">Återställ rundor</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
